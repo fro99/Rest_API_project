@@ -1,0 +1,51 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #213547;
+  background-color: #fdf7f2;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #c07b50;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #8b5a2b;
+}
+
+button {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.1em;
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #f4e1d2;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+button:hover {
+  border-color: #c07b50;
+  background-color: #f0d0b8;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid #c07b50;
+  outline-offset: 2px;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}

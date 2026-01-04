@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: diary
+
+  datasource:
+    url: jdbc:h2:file:./data/diarydb;MODE=MySQL;AUTO_SERVER=TRUE;AUTO_RECONNECT=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: false  # 보안: 외부 접속 차단 (로컬만 허용)
+        trace: false  # 디버그 추적 비활성화
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+server:
+  port: 8081
+
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+app:
+  upload-dir: ./uploads
